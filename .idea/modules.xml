@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/01-ComparacaoSoma/01-ComparacaoSoma.iml" filepath="$PROJECT_DIR$/01-ComparacaoSoma/01-ComparacaoSoma.iml" />
+      <module fileurl="file://$PROJECT_DIR$/02-AnalisadorDeNumeros/02-AnalisadorDeNumeros.iml" filepath="$PROJECT_DIR$/02-AnalisadorDeNumeros/02-AnalisadorDeNumeros.iml" />
+      <module fileurl="file://$PROJECT_DIR$/03-SomaOuMultiplicacao/03-SomaOuMultiplicacao.iml" filepath="$PROJECT_DIR$/03-SomaOuMultiplicacao/03-SomaOuMultiplicacao.iml" />
+      <module fileurl="file://$PROJECT_DIR$/04-AntecessorSucessor/04-AntecessorSucessor.iml" filepath="$PROJECT_DIR$/04-AntecessorSucessor/04-AntecessorSucessor.iml" />
+      <module fileurl="file://$PROJECT_DIR$/05-CalculoSalarioMinimo/05-CalculoSalarioMinimo.iml" filepath="$PROJECT_DIR$/05-CalculoSalarioMinimo/05-CalculoSalarioMinimo.iml" />
+      <module fileurl="file://$PROJECT_DIR$/06-ReajusteSalarial/06-ReajusteSalarial.iml" filepath="$PROJECT_DIR$/06-ReajusteSalarial/06-ReajusteSalarial.iml" />
+      <module fileurl="file://$PROJECT_DIR$/07-VerificacaoBooleana/07-VerificacaoBooleana.iml" filepath="$PROJECT_DIR$/07-VerificacaoBooleana/07-VerificacaoBooleana.iml" />
+      <module fileurl="file://$PROJECT_DIR$/08-OrdemDecrescente/08-OrdemDecrescente.iml" filepath="$PROJECT_DIR$/08-OrdemDecrescente/08-OrdemDecrescente.iml" />
+      <module fileurl="file://$PROJECT_DIR$/09-CalculadoraIMC/09-CalculadoraIMC.iml" filepath="$PROJECT_DIR$/09-CalculadoraIMC/09-CalculadoraIMC.iml" />
+      <module fileurl="file://$PROJECT_DIR$/10-MediaTresNotas/10-MediaTresNotas.iml" filepath="$PROJECT_DIR$/10-MediaTresNotas/10-MediaTresNotas.iml" />
+      <module fileurl="file://$PROJECT_DIR$/11-MediaAprovacao/11-MediaAprovacao.iml" filepath="$PROJECT_DIR$/11-MediaAprovacao/11-MediaAprovacao.iml" />
+      <module fileurl="file://$PROJECT_DIR$/12-CaixaLojaDescontos/12-CaixaLojaDescontos.iml" filepath="$PROJECT_DIR$/12-CaixaLojaDescontos/12-CaixaLojaDescontos.iml" />
+      <module fileurl="file://$PROJECT_DIR$/13-VerificadorMaioridade/13-VerificadorMaioridade.iml" filepath="$PROJECT_DIR$/13-VerificadorMaioridade/13-VerificadorMaioridade.iml" />
+      <module fileurl="file://$PROJECT_DIR$/14-TrocaDeVariaveis/14-TrocaDeVariaveis.iml" filepath="$PROJECT_DIR$/14-TrocaDeVariaveis/14-TrocaDeVariaveis.iml" />
+      <module fileurl="file://$PROJECT_DIR$/15-CalculoIdadeDias/15-CalculoIdadeDias.iml" filepath="$PROJECT_DIR$/15-CalculoIdadeDias/15-CalculoIdadeDias.iml" />
+      <module fileurl="file://$PROJECT_DIR$/16-ClassificadorTriangulos/16-ClassificadorTriangulos.iml" filepath="$PROJECT_DIR$/16-ClassificadorTriangulos/16-ClassificadorTriangulos.iml" />
+      <module fileurl="file://$PROJECT_DIR$/17-ConversorTemperatura/17-ConversorTemperatura.iml" filepath="$PROJECT_DIR$/17-ConversorTemperatura/17-ConversorTemperatura.iml" />
+      <module fileurl="file://$PROJECT_DIR$/18-UltrapassagemAltura/18-UltrapassagemAltura.iml" filepath="$PROJECT_DIR$/18-UltrapassagemAltura/18-UltrapassagemAltura.iml" />
+      <module fileurl="file://$PROJECT_DIR$/19-TabuadaCompleta/19-TabuadaCompleta.iml" filepath="$PROJECT_DIR$/19-TabuadaCompleta/19-TabuadaCompleta.iml" />
+      <module fileurl="file://$PROJECT_DIR$/20-TabuadaPersonalizada/20-TabuadaPersonalizada.iml" filepath="$PROJECT_DIR$/20-TabuadaPersonalizada/20-TabuadaPersonalizada.iml" />
+      <module fileurl="file://$PROJECT_DIR$/exerciciosDeLogica.iml" filepath="$PROJECT_DIR$/exerciciosDeLogica.iml" />
+    </modules>
+  </component>
+</project>
